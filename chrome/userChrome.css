@@ -711,8 +711,7 @@ margin-bottom: 5px !important;
 tab-split-view-wrapper {
 height: fit-content !important;
 background: #0000 !important;
-min-width: fit-content !important;
-max-width: 430px !important;
+max-width: fit-content !important;
 display: flex !important;
 }
 
@@ -726,3 +725,9 @@ tab-split-view-wrapper .tabbrowser-tab[fadein]:not([pinned]) {max-width: 215px !
 
 tab-split-view-wrapper:has(+ tab.tabbrowser-tab) .tabbrowser-tab{border-top-right-radius: 0px !important; border-bottom-right-radius: 0px !important;}
 tab.tabbrowser-tab:has(+ tab-split-view-wrapper) + tab-split-view-wrapper .tabbrowser-tab{border-top-left-radius: 0px !important; border-bottom-left-radius: 0px !important;}
+
+
+
+body { &:-moz-window-inactive { background-color: var(--toolbox-background-color) !important;}}
+
+
